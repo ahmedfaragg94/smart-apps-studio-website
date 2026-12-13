@@ -22,14 +22,14 @@
     footer{border-top:1px solid var(--line);padding:27px 0;color:#8da4bd;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     [data-en]{display:none}body.en{direction:ltr}body.en [data-ar]{display:none}body.en [data-en]{display:initial}body.en .section-head,body.en .lead{text-align:left}
     @media(max-width:900px){.hero{grid-template-columns:1fr;gap:15px;padding-top:75px}.visual{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{height:66px}.links{display:none}.menu{display:block}.nav-actions .btn{display:none}.hero{padding:65px 0 45px;min-height:auto}h1{font-size:43px}.lead{font-size:16px}.visual{min-height:290px;transform:scale(.86);margin:-10px 0}.cards,.work,.process{grid-template-columns:1fr}.card{min-height:auto}.contact{padding:28px;display:block}.contact .btn{margin-top:20px}section{padding:65px 0}.orbit{width:340px}.f1{right:-8px}.f2{left:-8px}}
+    @media(max-width:620px){.links.open{display:flex}.wrap{width:min(var(--max),calc(100% - 28px))}.nav{height:66px}.links{display:none}.menu{display:block}.nav-actions .btn{display:none}.hero{padding:65px 0 45px;min-height:auto}h1{font-size:43px}.lead{font-size:16px}.visual{min-height:290px;transform:scale(.86);margin:-10px 0}.cards,.work,.process{grid-template-columns:1fr}.card{min-height:auto}.contact{padding:28px;display:block}.contact .btn{margin-top:20px}section{padding:65px 0}.orbit{width:340px}.f1{right:-8px}.f2{left:-8px}}
   </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav">
   <a class="brand" href="#home" aria-label="Smart Apps Studio"><span class="mark">S</span><span>Smart Apps Studio</span></a>
   <nav class="links" aria-label="Main navigation"><a href="#services"><span data-ar>خدماتنا</span><span data-en>Services</span></a><a href="#about"><span data-ar>من نحن</span><span data-en>About</span></a><a href="#work"><span data-ar>أعمالنا</span><span data-en>Work</span></a><a href="#process"><span data-ar>آلية العمل</span><span data-en>Process</span></a></nav>
-  <div class="nav-actions"><button class="lang" id="lang" type="button">EN</button><a class="btn" href="#contact"><span data-ar>ابدأ مشروعك</span><span data-en>Start a project</span></a><button class="menu" id="menu" type="button" aria-label="Open navigation">☰</button></div>
+  <div class="nav-actions"><button class="lang" id="lang" type="button">EN</button><a class="btn" href="#contact"><span data-ar>ابدأ مشروعك</span><span data-en>Start a project</span></a><button class="menu" id="menu" type="button" aria-label="Open navigation" aria-expanded="false">☰</button></div>
 </div></header>
 <main>
 <section class="wrap hero" id="home">
@@ -76,7 +76,12 @@
   const langButton=document.getElementById('lang');
   langButton.addEventListener('click',()=>{const english=document.body.classList.toggle('en');document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';langButton.textContent=english?'عربي':'EN';});
   document.getElementById('year').textContent=new Date().getFullYear();
-  document.getElementById('menu').addEventListener('click',()=>{const nav=document.querySelector('.links');const open=nav.style.display==='flex';nav.style.display=open?'none':'flex';nav.style.flexDirection='column';nav.style.position='absolute';nav.style.top='66px';nav.style.left='14px';nav.style.right='14px';nav.style.padding='18px';nav.style.background='#0d2038';nav.style.border='1px solid rgba(164,198,235,.16)';nav.style.borderRadius='14px';});
+  const menuButton=document.getElementById('menu');
+  const navigation=document.querySelector('.links');
+  function closeNavigation(){navigation.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');}
+  menuButton.addEventListener('click',()=>{const open=navigation.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
+  navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeNavigation));
+  window.addEventListener('resize',()=>{if(window.innerWidth>620)closeNavigation();});
 </script>
 </body>
 </html>
