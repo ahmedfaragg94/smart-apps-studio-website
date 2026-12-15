@@ -18,7 +18,8 @@
     .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.about-panel{padding:32px;border-radius:22px;background:linear-gradient(145deg,#12345a,#0b1d33);border:1px solid var(--line)}.about-panel h3{font-size:26px;margin:0 0 14px}.about-panel p{color:var(--muted);margin:0}.principles{display:grid;gap:15px}.principle{display:flex;gap:14px;align-items:flex-start}.check{color:var(--cyan);font-size:20px}.principle strong{display:block}.principle span:last-child{color:var(--muted);font-size:14px}
     .work{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.work-card{overflow:hidden;border-radius:18px;border:1px solid var(--line);background:#0c2037}.work-art{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,#1d67b0,#0d2948 55%,#08172a);font-size:40px;font-weight:900;letter-spacing:3px}.work-body{padding:23px}.work-body h3{margin:0 0 7px}.work-body p{margin:0 0 14px;color:var(--muted);font-size:14px}.tag{display:inline-block;border:1px solid #3977a6;color:#a8dfff;border-radius:99px;padding:4px 10px;font-size:11px}.honest{font-size:13px;color:#8ea6c1;margin-top:20px}
     .process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;counter-reset:step}.step{padding:22px;border-top:1px solid #3288d8;background:linear-gradient(180deg,#10284466,transparent);counter-increment:step}.step:before{content:"0" counter(step);color:var(--cyan);font-size:13px;font-weight:800}.step h3{margin:10px 0 6px}.step p{color:var(--muted);font-size:14px;margin:0}
-    .contact{padding:50px;border:1px solid #2b6697;border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#1d5c9b66,transparent 55%),#0d2038;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:clamp(28px,4vw,42px);margin:0 0 8px}.contact p{margin:0;color:var(--muted)}
+    .contact{padding:50px;border:1px solid #2b6697;border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#1d5c9b66,transparent 55%),#0d2038;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .lead-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}.lead-form label{display:grid;gap:6px;color:var(--muted);font-size:13px}.lead-form input,.lead-form select,.lead-form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#081a2e;color:var(--text);font:inherit;outline:none}.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{border-color:var(--cyan)}.lead-form textarea{min-height:110px;resize:vertical}.lead-form .full{grid-column:1/-1}.lead-form button{cursor:pointer;font:inherit}.form-note{color:#8ea6c1;font-size:12px;margin-top:12px}@media(max-width:620px){.lead-form{grid-template-columns:1fr}}.contact h2{font-size:clamp(28px,4vw,42px);margin:0 0 8px}.contact p{margin:0;color:var(--muted)}
     footer{border-top:1px solid var(--line);padding:27px 0;color:#8da4bd;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     [data-en]{display:none}body.en{direction:ltr}body.en [data-ar]{display:none}body.en [data-en]{display:initial}body.en .section-head,body.en .lead{text-align:left}
     @media(max-width:900px){.hero{grid-template-columns:1fr;gap:15px;padding-top:75px}.visual{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}}
@@ -69,13 +70,33 @@
   <article class="step"><h3><span data-ar>البناء والاختبار</span><span data-en>Build & Test</span></h3><p><span data-ar>نطوّر الحل ونراجع الوظائف والجودة.</span><span data-en>We build the solution and review quality and functionality.</span></p></article>
   <article class="step"><h3><span data-ar>المراجعة والتسليم</span><span data-en>Review & Delivery</span></h3><p><span data-ar>تراجع المخرجات وتعتمدها قبل الإطلاق.</span><span data-en>You review and approve the deliverables before launch.</span></p></article>
 </div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">LET'S BUILD SOMETHING</div><h2><span data-ar>عندك فكرة؟ لنبدأ الحديث.</span><span data-en>Have an idea? Let's talk.</span></h2><p><span data-ar>تواصل معنا مباشرة عبر واتساب لمناقشة فكرتك وبدء مشروعك.</span><span data-en>Message us directly on WhatsApp to discuss your idea and start your project.</span></p></div><a class="btn" href="https://wa.me/201065071900?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%85%D8%B9%20Smart%20Apps%20Studio" target="_blank" rel="noopener noreferrer"><span data-ar>تواصل عبر واتساب</span><span data-en>Contact via WhatsApp</span> ↗</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact" style="display:block"><div><div class="kicker">LET'S BUILD SOMETHING</div><h2><span data-ar>ابدأ طلب مشروعك</span><span data-en>Start your project request</span></h2><p><span data-ar>املأ البيانات الأساسية، وسنفتح واتساب برسالة جاهزة بتفاصيل طلبك.</span><span data-en>Share a few details and WhatsApp will open with your project request ready to send.</span></p></div><form class="lead-form" id="leadForm">
+<label><span data-ar>الاسم</span><span data-en>Name</span><input name="name" autocomplete="name" required maxlength="100" placeholder="الاسم / Your name"></label>
+<label><span data-ar>رقم واتساب</span><span data-en>WhatsApp number</span><input name="phone" autocomplete="tel" required maxlength="30" placeholder="+20..."></label>
+<label><span data-ar>الخدمة المطلوبة</span><span data-en>Service needed</span><select name="service" required><option value="">اختر الخدمة / Choose a service</option><option>موقع أو تطبيق / Website or app</option><option>ذكاء اصطناعي وأتمتة / AI & automation</option><option>لعبة أو أداة تفاعلية / Game or interactive tool</option><option>منتج رقمي أو SaaS / Digital product or SaaS</option><option>خدمة أخرى / Other</option></select></label>
+<label><span data-ar>الميزانية التقريبية (اختياري)</span><span data-en>Estimated budget (optional)</span><input name="budget" maxlength="80" placeholder="اختياري / Optional"></label>
+<label class="full"><span data-ar>وصف مختصر للمشروع</span><span data-en>Brief project description</span><textarea name="details" maxlength="1500" placeholder="احكي لنا عن فكرتك / Tell us about your idea"></textarea></label>
+<div class="full"><button class="btn" type="submit"><span data-ar>إرسال الطلب عبر واتساب</span><span data-en>Send request via WhatsApp</span> ↗</button><p class="form-note"><span data-ar>بالضغط، ستُفتح محادثة واتساب لتراجع الرسالة وترسلها بنفسك. لا يتم حفظ البيانات على الموقع في هذه المرحلة.</span><span data-en>This opens WhatsApp so you can review and send the message. The website does not store submissions yet.</span></p></div>
+</form></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> Smart Apps Studio. We Build Your Digital Ideas.</span><span><span data-ar>مصر · نعمل على نطاق عالمي</span><span data-en>Egypt · Working globally</span></span></div></footer>
 <script>
   const langButton=document.getElementById('lang');
   langButton.addEventListener('click',()=>{const english=document.body.classList.toggle('en');document.documentElement.lang=english?'en':'ar';document.documentElement.dir=english?'ltr':'rtl';langButton.textContent=english?'عربي':'EN';});
   document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('leadForm').addEventListener('submit',(event)=>{
+    event.preventDefault();
+    const data=new FormData(event.currentTarget);
+    const message=[
+      'طلب مشروع جديد — Smart Apps Studio',
+      'الاسم: '+data.get('name'),
+      'رقم واتساب العميل: '+data.get('phone'),
+      'الخدمة: '+data.get('service'),
+      'الميزانية: '+(data.get('budget')||'لم يحدد'),
+      'تفاصيل المشروع: '+(data.get('details')||'لم يضف تفاصيل')
+    ].join('\\n');
+    window.open('https://wa.me/201065071900?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+  });
   document.getElementById('menu').addEventListener('click',()=>{const nav=document.querySelector('.links');const open=nav.style.display==='flex';nav.style.display=open?'none':'flex';nav.style.flexDirection='column';nav.style.position='absolute';nav.style.top='66px';nav.style.left='14px';nav.style.right='14px';nav.style.padding='18px';nav.style.background='#0d2038';nav.style.border='1px solid rgba(164,198,235,.16)';nav.style.borderRadius='14px';});
 </script>
 </body>
