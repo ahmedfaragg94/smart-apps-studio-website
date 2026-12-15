@@ -94,7 +94,7 @@
       'الخدمة: '+data.get('service'),
       'الميزانية: '+(data.get('budget')||'لم يحدد'),
       'تفاصيل المشروع: '+(data.get('details')||'لم يضف تفاصيل')
-    ].join('\\n');
+    ].join('\n');
     window.open('https://wa.me/201065071900?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
   });
   document.getElementById('menu').addEventListener('click',()=>{const nav=document.querySelector('.links');const open=nav.style.display==='flex';nav.style.display=open?'none':'flex';nav.style.flexDirection='column';nav.style.position='absolute';nav.style.top='66px';nav.style.left='14px';nav.style.right='14px';nav.style.padding='18px';nav.style.background='#0d2038';nav.style.border='1px solid rgba(164,198,235,.16)';nav.style.borderRadius='14px';});
